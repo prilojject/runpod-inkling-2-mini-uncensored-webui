@@ -1,6 +1,6 @@
 # Inkling-2-Mini Uncensored Chat — llama.cpp + Open WebUI (RunPod Pod template)
 
-Public Pod template (deploy link is added after the GPU smoke test).
+**[▶ Deploy on RunPod](https://console.runpod.io/deploy?template=a32lfsf1gt)** · template `a32lfsf1gt` · public Pod template
 
 Zero-config private vision + chat: deploy the template, wait for the model to download, open the chat and attach images. Nothing to configure, no Hugging Face token needed.
 
@@ -9,7 +9,7 @@ Zero-config private vision + chat: deploy the template, wait for the model to do
 - **A private chat in the browser that understands images.** Open WebUI is pre-wired to Inkling-2-Mini Uncensored with its vision projector; sign up (the first account becomes admin), attach an image and ask about it.
 - **An OpenAI-compatible API** on port 8000 (`/v1/chat/completions`, text and `image_url` parts, base64 data URLs supported).
 - **64k context**, one chat slot, all model layers on the GPU, KV cache quantized to `q8_0`, flash attention.
-- **GPU smoke test:** pending.
+- **Measured on 1x RTX 3090 24 GB (COMMUNITY, 2026-12-30):** first boot (image pull + ~17.2 GB download + load) reached llama-server `/health` 200 about **2 min 42 s** after pod rental; Open WebUI answered HTTP 200 at about the same time. Text generation **~90.9 tok/s** (465-token answer, `reasoning_effort: low`). Vision test: a 512×512 image with a red circle on white and the blue text "HELLO 42" was described correctly (red circular disk, white background, dark blue bold "HELLO 42").
 - Needs one **24 GB GPU** (RTX 3090, RTX 4090, RTX A5000, L4, RTX PRO 4000 Blackwell) or bigger. Use at least 16 GB of system RAM.
 
 - **Model:** [AtomicChat/Inkling-2-Mini-Uncensored-GGUF](https://huggingface.co/AtomicChat/Inkling-2-Mini-Uncensored-GGUF), an uncensored (lower-refusal) build of [thinkingmachines/Inkling-2-Mini](https://huggingface.co/thinkingmachines/Inkling-2-Mini) by AtomicChat, a 26.4B mixture-of-experts model (3.4B active, looped core). Apache 2.0.
@@ -22,7 +22,7 @@ Zero-config private vision + chat: deploy the template, wait for the model to do
 
 ## Quick start on RunPod
 
-Deploy link will be added after the GPU smoke test.
+**Deploy:** https://console.runpod.io/deploy?template=a32lfsf1gt
 
 1. Deploy the template on a **24 GB GPU** or bigger.
 2. Open **Connect → HTTP 8080**. The chat UI loads within a few minutes; the model appears in the model list after the first-boot download (~17.2 GB) and load. Restarts reuse the files in `/workspace`.

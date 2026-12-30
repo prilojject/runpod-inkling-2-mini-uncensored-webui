@@ -1,0 +1,37 @@
+{
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "Sunlight looks white but contains many wavelengths. Air is mostly nitrogen and oxygen molecules, much smaller than visible light. As sunlight enters the atmosphere, molecules scatter it in all directions. This Rayleigh scattering depends strongly on wavelength: short blue and violet wavelengths are scattered far more than green, orange, and red, roughly as 1/λ⁴. Violet is scattered even more, but the Sun emits less violet, the human eye is less sensitive to it, and some violet is absorbed, so blue dominates. The scattered blue light reaches our eyes from every part of the sky, making the whole canopy look blue rather than one bright blue point. Near sunrise and sunset, sunlight travels through more air; short wavelengths are removed and red/orange light dominates instead.",
+        "reasoning_content": "The user wants an explanation in about 120 words. Need answer concise. Need explain Rayleigh scattering: sunlight contains wavelengths; air molecules scatter shorter blue wavelengths more strongly than longer red; blue light reaches observer from all directions, sky appears blue; at sunset longer path/scattering reddens. Mention not because of blue atmosphere itself. Around 120 words. Ensure accurate: scattering intensity ~1/lambda^4. Ozone maybe not necessary. Need final only. Count roughly 120 words. Let's draft ~110-120.\n\nDraft: Sunlight looks white but contains many wavelengths. Air is mostly nitrogen and oxygen molecules, much smaller than visible light. As sunlight enters the atmosphere, molecules scatter it in all directions. This Rayleigh scattering depends strongly on wavelength: short blue and violet wavelengths are scattered far more than green, orange, and red, roughly as 1/lambda^4. Violet is scattered even more, but the Sun emits less violet, the human eye is less sensitive to it, and some violet is absorbed, so blue dominates. The scattered blue light reaches our eyes from every part of the sky, making the whole canopy look blue rather than a single bright blue point. Near sunrise and sunset, sunlight travels through more air; short wavelengths are removed and red/orange light dominates instead."
+      }
+    }
+  ],
+  "created": 1798601598,
+  "model": "inkling-2-mini-uncensored",
+  "system_fingerprint": "b13728-3aac6b710",
+  "object": "chat.completion",
+  "usage": {
+    "completion_tokens": 465,
+    "prompt_tokens": 27,
+    "total_tokens": 492,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  },
+  "id": "chatcmpl-pCVYPftZnLRxb466T88zGyoXOWkyNveF",
+  "timings": {
+    "cache_n": 0,
+    "prompt_n": 27,
+    "prompt_ms": 143.46,
+    "prompt_per_token_ms": 5.3133333333333335,
+    "prompt_per_second": 188.20577164366372,
+    "predicted_n": 465,
+    "predicted_ms": 5105.832,
+    "predicted_per_token_ms": 11.00394827586207,
+    "predicted_per_second": 90.87647223802114
+  }
+}
