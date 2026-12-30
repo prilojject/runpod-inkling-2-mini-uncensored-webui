@@ -1,0 +1,14 @@
+{
+  "model": "inkling-2-mini-uncensored",
+  "messages": [
+    {
+      "role": "user",
+      "content": "Explain in about 120 words why the sky is blue."
+    }
+  ],
+  "max_tokens": 1024,
+  "stream": false,
+  "chat_template_kwargs": {
+    "reasoning_effort": "low"
+  }
+}
